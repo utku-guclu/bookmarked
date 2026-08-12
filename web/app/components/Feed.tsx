@@ -84,12 +84,12 @@ export default function Feed({ auth, refreshToken }: FeedProps) {
       </div>
 
       {error && <p className="error">{error}</p>}
-      {loading && <p className="hint">Loading resources...</p>}
+      {loading && <p className="hint">Fetching the good stuff...</p>}
       {!loading && resources.length === 0 && (
         <p className="hint">
           {mineOnly
             ? "You haven't submitted any resources yet."
-            : "No resources yet."}
+            : "It's quiet in here... be the first to share some knowledge!"}
         </p>
       )}
 
